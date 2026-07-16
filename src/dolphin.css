@@ -1,0 +1,1 @@
+.page:after{content:'🐬';position:absolute;z-index:2;left:5%;bottom:105px;font-size:40px;animation:dolphin-swim 12s ease-in-out infinite}@keyframes dolphin-swim{0%{transform:translateX(0) rotate(-8deg)}45%{transform:translateX(70vw) rotate(8deg)}50%{transform:translateX(70vw) rotate(180deg)}95%{transform:translateX(0) rotate(188deg)}100%{transform:translateX(0) rotate(352deg)}}
